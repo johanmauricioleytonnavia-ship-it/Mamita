@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Leones — Página informativa</title>
+  <style>
+    :root{--bg:#0b1220;--card:#071227;--accent:#f59e0b;--muted:#9fbfd0}
+    *{box-sizing:border-box;font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+    body{margin:0;min-height:100vh;background:linear-gradient(180deg,#061226 0%, #081427 100%);color:#e6eef8;display:flex;align-items:center;justify-content:center;padding:24px;}
+    .wrap{width:100%;max-width:980px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:28px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.02)}
+    header{display:flex;gap:18px;align-items:center}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent), #7c3aed);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:#081226}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:8px 0 18px;color:var(--muted)}
+    .hero{margin-top:18px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .hero img{width:100%;height:auto;display:block}
+    .content{display:grid;grid-template-columns:1fr;gap:14px;margin-top:16px}
+    h2{margin:6px 0;color:var(--accent)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .card{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    footer{margin-top:18px;color:#94c0d6;font-size:13px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+    a{color:var(--accent);text-decoration:none}
+    .btn{padding:8px 12px;border-radius:8px;background:var(--accent);color:#071226;font-weight:700;border:none;cursor:pointer}
+    @media (max-width:600px){header{flex-direction:column;align-items:flex-start}.logo{width:56px;height:56px} .content{gap:10px}}
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <header>
+      <div class="logo">LEO</div>
+      <div>
+        <h1>Leones — Datos rápidos y bonitos</h1>
+        <p class="lead">Una página simple sobre los leones: qué son, dónde viven, cómo se organizan y por qué importan. Ideal para tarea o para presumir en clase.</p>
+      </div>
+    </header>
+
+    <section class="hero" aria-label="imagen de león">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Lion_%28Panthera_leo%29_male_6y.jpg" alt="León macho descansando" />
+    </section>
+
+    <section class="content">
+      <div class="card">
+        <h2>¿Qué es un león?</h2>
+        <p>El león (<em>Panthera leo</em>) es un gran felino social que históricamente habitó partes de África, Asia y Europa. Hoy su distribución está mucho más reducida. Es conocido por la melena de los machos y por vivir en grupos llamados <strong>prides</strong>.</p>
+        <p style="font-size:13px;color:var(--muted)"><strong>Fuentes:</strong> Wikipedia, Britannica. </p>
+      </div>
+
+      <div class="card">
+        <h2>Hábitat</h2>
+        <p>Los leones prefieren sabanas, praderas y matorrales abiertos donde hay herbívoros para cazar. Aunque son más diurnos que otros felinos, pueden cambiar a actividad nocturna si están perseguidos.</p>
+        <p style="font-size:13px;color:var(--muted)"><strong>Fuente:</strong> Britannica, National Geographic.</p>
+      </div>
+
+      <div class="card">
+        <h2>Estructura social</h2>
+        <p>Un <em>pride</em> típico incluye varias hembras emparentadas, sus crías y uno o varios machos adultos. Las hembras hacen la mayor parte de la cacería coordinada, mientras los machos defienden el territorio.</p>
+        <p style="font-size:13px;color:var(--muted)"><strong>Fuente:</strong> National Geographic.</p>
+      </div>
+
+      <div class="card">
+        <h2>Conservación</h2>
+        <p>Las poblaciones de leones han disminuido dramáticamente en las últimas décadas por pérdida de hábitat, caza y conflictos con humanos. Hoy se estima que quedan decenas de miles en estado salvaje, y su estatus requiere esfuerzos de conservación.</p>
+        <p style="font-size:13px;color:var(--muted)"><strong>Fuentes:</strong> Wikipedia, A-Z Animals, Town & Country.</p>
+      </div>
+
+      <div class="card">
+        <h2>Curiosidades</h2>
+        <ul>
+          <li>El rugido de un león puede oírse hasta 8 kilómetros en condiciones favorables.</li>
+          <li>Las leonas cazan en grupo y coordinan emboscadas.</li>
+          <li>La melena puede servir para impresionar a rivales y atraer hembras.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>¿Quieres que la publique?</h2>
+        <p>Puedo darte instrucciones exactas para publicar en <strong>Replit</strong>, <strong>GitHub Pages</strong> o <strong>Netlify</strong>, o te doy el archivo listo para subir. No puedo subirlo a una cuenta tuya sin acceso, pero te guío paso a paso.</p>
+        <div style="margin-top:8px;">
+          <button class="btn" id="download">Descargar HTML</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>Imágenes: Wikimedia Commons. Texto: Wikipedia / Britannica / National Geographic / A-Z Animals / Town & Country.</div>
+      <div><small>Creada para: johan leyton</small></div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('download').addEventListener('click', ()=>{
+      const content = '<!doctype html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([content], {type: 'text/html;charset=utf-8'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'leones.html';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
